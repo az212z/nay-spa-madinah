@@ -1,0 +1,1 @@
+window.BRAND={"slug": "nay-spa-madinah", "latin": "NAY SPA", "primary": "#1b2423", "paper": "#f8f6ef", "accent": "#74675a", "font": "Brand", "services": ["خدمة تجريبية أ", "خدمة تجريبية ب", "خدمة تجريبية ج"], "name": "ناي سبا", "wa": "https://wa.me/966541777972"};
